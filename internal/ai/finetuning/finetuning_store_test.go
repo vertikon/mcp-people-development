@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-people-development/internal/domain/entities"
 )
 
 // mockFinetuningRepository is a mock implementation of FinetuningRepository

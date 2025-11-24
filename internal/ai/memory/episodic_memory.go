@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-people-development/internal/domain/entities"
 )
 
 // EpisodicMemoryManager manages episodic memory operations

@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-people-development/internal/mcp/validators"
+	"github.com/vertikon/mcp-people-development/pkg/logger"
 	"go.uber.org/zap"
 )
 
